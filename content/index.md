@@ -24,9 +24,6 @@ Web Application, Linux, Windows, AWS Cloud, Container, API 등 다양한 환경�
 
 ### 블랙박스 모의해킹 테스트
 
-**기간 :** 2026.11.25 ~ 2026.11.29
-**역할 :** Penetration Testing
-
 #### 주요 기술
 
 `Penetration Testing` `Black Box` `Nmap` `Burp Suite` `Web Security` `Linux` `Windows` `Privilege Escalation` `CVSS v4.0`
@@ -62,9 +59,6 @@ Web Application, Linux, Windows, AWS Cloud, Container, API 등 다양한 환경�
 
 ### AWS 기반 클라우드 인프라 구축 및 자동화 취약점 진단
 
-**기간 :** 2026.06.04 ~ 2026.06.17
-**역할 :** Team Leader | Vulnerability Assessment
-
 #### 주요 기술
 
 `AWS` `VPC` `EC2` `IAM` `Security Groups` `NACL` `Auto Scaling` `RDS` `Docker` `Burp Suite` `Nmap`
@@ -97,9 +91,6 @@ AWS 기반 클라우드 환경을 구축하고 주요정보통신기반시설 �
 
 ### 고가용성 보안 인프라 구축 프로젝트
 
-**기간 :** 2026.06.04 ~ 2026.06.17
-**역할 :** Team Leader | infrastructure
-
 #### 주요 기술
 
 `pfSense` `CARP` `HAProxy` `Suricata` `Wazuh` `MariaDB` `ModSecurity` `OWASP CRS` `Docker` `VMware`
@@ -109,29 +100,19 @@ AWS 기반 클라우드 환경을 구축하고 주요정보통신기반시설 �
 서비스의 연속성과 보안성을 고려한 고가용성 인프라를 설계하고 네트워크 및 시스템 보안 솔루션을 구축하였습니다.
 
 - WEB, WAS, DB 기반 서비스 아키텍처 설계 및 구축
-
 - pfSense 이중화 및 CARP 기반 고가용성 네트워크 구성
-
 - HAProxy를 이용한 웹 서버 부하 분산
-
 - ModSecurity 및 OWASP CRS 기반 WAF 구축
-
 - Suricata IDS/IPS 기반 네트워크 보안 정책 적용
-
 - Wazuh 기반 중앙집중형 보안 모니터링 환경 구축
-
 - Docker Container 기반 서비스 실행 환경 표준화
-
 - 장애 전환 및 접근 제어 정책 검증
 
 #### 프로젝트 성과
 
 - 장애 발생 시 자동 장애 전환을 통한 서비스 연속성 검증
-
 - Wazuh 기반 SIEM 구축 및 외부 공격 탐지 검증
-
 - 네트워크 및 시스템 보안 정책의 동작 검증
-
 - 서버별 실행 환경 표준화 및 서비스 동작 일관성 확보
 
 ---
@@ -143,58 +124,71 @@ AWS 기반 클라우드 환경을 구축하고 주요정보통신기반시설 �
 #### 주요 실습 분야
 
 - Web Application Security
-
 - Linux & Windows Privilege Escalation
-
 - API Security
-
 - Active Directory
-
 - Database Security
-
 - Container Security
-
 - Authentication & Access Control
-
 - Public CVE & PoC Analysis
-
-#### 보고서 구성
-
-- 정보 수집 및 서비스 열거
-
-- 취약점 분석 및 발생 원인 확인
-
-- 공격 재현 절차 및 증적 자료
-
-- CVE, CWE 기반 취약점 분류
-
-- CVSS 기반 위험도 평가
-
-- 취약점 조치 방안 및 권고 사항
 
 ---
 
 ## Skills.
 
+#### Offensive Security
+
+`Penetration Testing` `Web Security` `Vulnerability Assessment` `Privilege Escalation` `Hash Cracking` `CVE Analysis` `CVSS v4.0`
+
+#### Network & System
+
+`TCP/IP` `Packet Analysis` `Linux` `Windows` `Active Directory Basics`
+
+#### Infrastructure & Defensive Security
+
+`Firewall` `WAF` `IDS/IPS` `SIEM` `High Availability` `Load Balancing` `Docker` `AWS Security`
+
 ---
 
 ## Experience
 
-#### 01.
-
-Estsoft 주관 인프라 보안 수강생으로 참여하여 3회 팀 프로젝트 진행
-
-- 2차,3차 팀 프로젝트에서 팀장 역할 수행
-- 5개월 진행되는 보안 강의에서 개근 및 우수 수료생 졸업
-
-#### 02.
-
-보안 인프라 교육 과정 학습 튜터 진행
+### K-Digital Training 정보보안 과정 학습 튜터
 
 - Linux 및 네트워크 기반 보안 인프라 교육 지원
-- 실습 환경 구성과 기술적 문제 해결 지원
-- 교육생 질의응답 및 기술 개념 설명
-- 네트워크 설계 및 보안 장비 배치 개념 설명
+- 네트워크 토폴로지 설계 및 인프라 구성 관련 기술 자문
+- 네트워크 및 보안 장비의 배치 위치와 구성 방식에 대한 기술 지원
+- 교육생의 실습 환경 구성 및 기술적 문제 해결 지원
+- 네트워크, 시스템 및 인프라 보안 관련 질의응답
+- 학습에 어려움을 겪는 교육생 대상 추가 이론 학습 지원
+- 교육생의 지속적인 보안 학습을 위한 CTF 문제 직접 설계 및 제작
+
+---
+
+## Education
+
+### ESTsoft 주관 K-Digital Training 정보보안 교육과정
+
+**기간 :** 2026.01.27 ~ 2026.06.17
+
+#### 주요 교육 내용
+
+- 네트워크 통신 원리 및 프로토콜 분석
+- Linux 및 Windows 시스템 운영
+- 네트워크 및 시스템 인프라 구축
+- 가상화 및 컨테이너 기반 인프라 구축
+- 고가용성 보안 인프라 설계 및 구축
+- Firewall, WAF, IDS/IPS 기반 보안 정책 구성
+- SIEM 기반 보안 모니터링 및 공격 탐지
+- 웹 애플리케이션 취약점 분석
+- AWS Cloud 인프라 구축 및 클라우드 보안
+- 취약점 영향도 분석 및 진단 보고서 작성
+
+#### 성과
+
+- 총 3회 팀 프로젝트 수행
+- 2차, 3차 팀 프로젝트 팀장 역할 수행
+- 정보보안 교육과정 개근 및 우수 교육생 수료
+- 교육과정 수료 이후 후속 기수 학습 튜터로 채용
 
 ---
 
