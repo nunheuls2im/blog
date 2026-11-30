@@ -117,7 +117,7 @@ AWS 기반 클라우드 환경을 구축하고 주요정보통신기반시설 �
 
 ---
 
-## Penetration Testing Labs
+## Penetration Testing Labs.
 
 다양한 시스템과 애플리케이션을 대상으로 개인 모의해킹 실습을 진행하며 취약점 분석과 침투 테스트 과정을 문서화하고 있습니다.
 
@@ -150,7 +150,7 @@ AWS 기반 클라우드 환경을 구축하고 주요정보통신기반시설 �
 
 ---
 
-## Experience
+## Experience.
 
 ### K-Digital Training 정보보안 과정 학습 튜터
 
