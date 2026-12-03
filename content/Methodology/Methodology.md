@@ -2,7 +2,7 @@
 publish: true
 title: Methodology
 created: 2026-12-03T12:07:02.144Z
-modified: 2026-12-03T12:22:05.253Z
+modified: 2026-12-03T12:27:12.725Z
 tags:
   - Methodology
 ---
@@ -27,15 +27,21 @@ tags:
 
 ---
 
-### 사전 협의
+### [[pre-engagement|사전 협의]]
+
+![[pre-engagement]]
 
 ---
 
-### 초기 정보 수집
+### [[reconnaissance|초기 정보 수집]]
+
+![[reconnaissance]]
 
 ---
 
-### 스캔 및 서비스 열거
+###
+
+\[\[scanning-enumeration|스캔 및 서비스 열거]
 
 ---
 
